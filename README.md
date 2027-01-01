@@ -41,3 +41,5 @@ The dashboard provides an interactive view of sales data, helping users understa
 This project helped me strengthen my practical skills in Power BI, data visualization, and business performance analysis.
 
 **Created as part of my Data Analyst learning journey.**
+powerbi_sales_dashboard screenshot
+<img width="1318" height="609" alt="image" src="https://github.com/user-attachments/assets/820a4637-d144-4c64-bff9-df22bac5b663" />
